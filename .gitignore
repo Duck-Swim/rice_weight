@@ -1,0 +1,9 @@
+/raw_rice
+/cropped_rice
+/test_data
+/train_data
+
+*.jpg
+*.text
+
+nothing_good.py

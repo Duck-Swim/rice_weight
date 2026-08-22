@@ -1,0 +1,60 @@
+rice_001.jpg 0.0
+rice_002.jpg 17.4
+rice_003.jpg 39.8
+rice_004.jpg 66.3
+rice_005.jpg 79.8
+rice_006.jpg 90.7
+rice_007.jpg 90.5
+rice_008.jpg 109.4
+rice_009.jpg 118.8
+rice_010.jpg 144.8
+rice_011.jpg 24.4 .
+rice_012.jpg 45.7
+rice_013.jpg 59.2 .
+rice_014.jpg 82.3
+rice_015.jpg 89.2 .
+rice_016.jpg 105.5
+rice_017.jpg 121.9
+rice_018.jpg 135.2
+rice_019.jpg 144.4
+rice_020.jpg 91.7
+rice_021.jpg 105.1
+rice_022.jpg 140.4
+rice_023.jpg 141.7
+rice_024.jpg 129.2
+rice_025.jpg 109.0
+rice_026.jpg 118.8
+rice_027.jpg 77.0 .
+rice_028.jpg 86.0 .
+rice_029.jpg 108.5 .
+rice_030.jpg 117.8 .
+rice_031.jpg 127.8 .
+rice_032.jpg 123.4 .
+rice_033.jpg 124.1 .
+rice_034.jpg 109.6 .
+rice_035.jpg 73.8 .
+rice_036.jpg 91.7 .
+rice_037.jpg 110.5
+rice_038.jpg 128.6
+rice_039.jpg 83.9
+rice_040.jpg 105.5
+rice_041.jpg 122.3
+rice_042.jpg 136.9
+rice_043.jpg 117.6 .
+rice_044.jpg 117.8 .
+rice_045.jpg 117.6 .
+rice_046.jpg 123.5
+rice_047.jpg 123.2
+rice_048.jpg 123.2
+rice_049.jpg 123.2
+rice_050.jpg 108.7 .
+rice_051.jpg 108.5 .
+rice_052.jpg 108.8 .
+rice_053.jpg 108.7 .
+rice_054.jpg 127.2
+rice_055.jpg 127.2
+rice_056.jpg 127.0
+rice_057.jpg 143.8
+rice_058.jpg 143.8
+rice_059.jpg 143.7
+rice_060.jpg 143.8
