@@ -5,5 +5,6 @@
 
 *.jpg
 *.text
+*.csv
 
 nothing_good.py
