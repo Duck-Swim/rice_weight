@@ -6,5 +6,7 @@
 *.jpg
 *.text
 *.csv
+*.pth
 
+anothertrash.py
 nothing_good.py

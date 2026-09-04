@@ -57,7 +57,7 @@ plt.ion()
 fig,ax = plt.subplots()
 loss_list=[]
 
-for epoch in range(8):
+for epoch in range(5):
     for img,label in train_loader:
         output=model(img)
         loss=criterion(output,label)
